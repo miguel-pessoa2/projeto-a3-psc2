@@ -8,8 +8,11 @@ public class ConnectionFactory {
 
     public Connection createConnection(){
 
-        String URL = "jdbc:mysql://localhost:3306/projeto";
+        //alterar para a sua URL do mysql, se necessário
+        String URL = "jdbc:mysql://localhost:3306/projetoa3";
+        //alterar para o seu usuário no mysql
         String USER = "root";
+        //alterar para a sua senha
         String PASSWORD = "274277mm";
 
         try{
