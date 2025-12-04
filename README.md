@@ -33,8 +33,15 @@ Crie o banco de dados e as tabelas necessárias, executando o script de mysql.tx
 
 #### Configuração da Conexão
 
-Localize a classe 'ConnectionFactory', responsável pela conexão com o banco de dados, e atualize os detalhes de conexão
+Localize a classe 'ConnectionFactory', responsável pela conexão com o banco de dados, e atualize os detalhes de conexão.
 caminho da classe ConnectionFactory: src\main\java\org\example\Model\ConnectionFactory.java
+
+### 3. Execução do Projeto
+
+### Clonagem do Repositório
+* Crie uma nova pasta no seu sistema e clone o repositório
+* Carregue o arquivo **pom.xml** para baixar as dependências do projeto
+* execute o arquivo **Main.java** para iniciar a aplicação
 
 # Funcionalidades Principais do Sistema
 
